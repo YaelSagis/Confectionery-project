@@ -16,7 +16,7 @@ type SortKey = 'name' | 'price' | 'prepTime';
   selector: 'app-recipes',
   imports: [ReactiveFormsModule, CurrencyPipe, Icon, Modal, RecipePhoto],
   templateUrl: './recipes.html',
-  styleUrl: './recipes.scss',
+  styleUrl: './recipes.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class RecipesPage {

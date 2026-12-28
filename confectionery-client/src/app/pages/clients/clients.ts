@@ -12,7 +12,7 @@ import { Modal } from '../../shared/modal';
   selector: 'app-clients',
   imports: [ReactiveFormsModule, Icon, Modal],
   templateUrl: './clients.html',
-  styleUrl: './clients.scss',
+  styleUrl: './clients.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ClientsPage {

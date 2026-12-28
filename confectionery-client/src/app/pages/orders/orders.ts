@@ -17,7 +17,7 @@ type ClientMode = 'existing' | 'new';
   selector: 'app-orders',
   imports: [ReactiveFormsModule, DatePipe, Icon, Modal],
   templateUrl: './orders.html',
-  styleUrl: './orders.scss',
+  styleUrl: './orders.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class OrdersPage implements OnInit {

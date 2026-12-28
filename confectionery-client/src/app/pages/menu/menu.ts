@@ -22,7 +22,7 @@ const CART_KEY = 'dolce.cart';
   selector: 'app-menu',
   imports: [ReactiveFormsModule, CurrencyPipe, Icon, Modal, RecipePhoto],
   templateUrl: './menu.html',
-  styleUrl: './menu.scss',
+  styleUrl: './menu.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class MenuPage {

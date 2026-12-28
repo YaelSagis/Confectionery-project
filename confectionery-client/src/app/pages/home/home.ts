@@ -13,7 +13,7 @@ interface Step {
   selector: 'app-home',
   imports: [RouterLink, Icon],
   templateUrl: './home.html',
-  styleUrl: './home.scss',
+  styleUrl: './home.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomePage {

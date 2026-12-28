@@ -11,7 +11,7 @@ import { Icon } from '../../shared/icon';
   selector: 'app-login',
   imports: [ReactiveFormsModule, Icon],
   templateUrl: './login.html',
-  styleUrl: './login.scss',
+  styleUrl: './login.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LoginPage {

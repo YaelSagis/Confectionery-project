@@ -24,7 +24,7 @@ interface Stat {
   selector: 'app-dashboard',
   imports: [RouterLink, DatePipe, Icon, Pastry],
   templateUrl: './dashboard.html',
-  styleUrl: './dashboard.scss',
+  styleUrl: './dashboard.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class DashboardPage {
